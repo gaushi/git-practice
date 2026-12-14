@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-Main todo
-=======
-Branch todo
->>>>>>> feature-bye
+Main todo Branch todo
