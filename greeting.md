@@ -1,1 +1,1 @@
-Hello, world! Hi, Git!
+Goodbye, Git
