@@ -1,2 +1,1 @@
-Hello, Git
-Branches are cheap
+Hello, World!
